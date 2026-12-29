@@ -1,6 +1,6 @@
 {
     "name": "POS Container Management",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.0.1",
     "author": "Mayam, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/pos",
     "license": "LGPL-3",
@@ -11,7 +11,8 @@
         "barcodes",
         "uom",
     ],
-    "post_init_hook": "_init_barcode_sequence",
+    "pre_init_hook": "pre_init_hook",
+    "post_init_hook": "post_init_hook",
     "data": [
         "security/ir.model.access.csv",
         "security/pos_container_security.xml",
